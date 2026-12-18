@@ -1,0 +1,6 @@
+{
+  "name": "Docs View",
+  "description": "Offline-first Android document manager and built-in viewer for PDF, Word, Excel, PowerPoint, OFD, OpenDocument, RTF, and Text files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
